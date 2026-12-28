@@ -18,7 +18,6 @@ The recurring engineering question is how much difficult cognitive work can be d
 - **[Collective Competence](https://github.com/BrianMills2718/collective-competence-research)** — public research overview of competence, goal discovery, perturbation, repair, and history-dependent adaptation in controlled systems.
 - **[Linguistic Core](https://github.com/BrianMills2718/linguistic-core)** — governed predicate/relation vocabulary compiled from established lexical-semantic resources.
 - **[Hypergraph Schema IR](https://github.com/BrianMills2718/hypergraph-schema-ir)** — typed n-ary data model that emits PostgreSQL, MongoDB, and GraphQL representations with explicit constraint-verdict limits.
-- **[KGAS thesis work](https://github.com/BrianMills2718/kgas1)** — knowledge-graph analysis system behind my dissertation work on LLM-generated ontologies and fringe discourse.
 
 ## How I work
 
